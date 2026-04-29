@@ -29,6 +29,41 @@ pip install -r requirements.txt
 python main.py
 ```
 
+## Quick start on a new computer (GitHub clone)
+
+1. Install prerequisites:
+   - Python 3.11+
+   - Git
+
+2. Clone the repository and open the project folder:
+```bash
+git clone https://github.com/nenoobick-bit/uchet_project.git
+cd uchet_project
+```
+
+3. Create and activate a virtual environment (recommended):
+
+Windows (cmd):
+```bat
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+4. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+5. Run tests (shows a short report with status and description for each test):
+```bash
+python -m unittest -v
+```
+
+6. Run the application:
+```bash
+python main.py
+```
+
 ## Building Executable
 
 To build a Windows executable:
